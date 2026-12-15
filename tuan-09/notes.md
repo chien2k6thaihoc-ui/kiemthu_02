@@ -88,7 +88,6 @@ số liệu mô phỏng.
 
 - Điểm mạnh: test chạy trên thiết bị thật, có ảnh minh chứng, có báo cáo HTML, không dùng
   `time.sleep`, đã xử lý lỗi môi trường (màn hình tắt) đúng gốc vấn đề.
-- Điểm còn hạn chế: chưa chạy song song nhiều thiết bị (chỉ một máy), chưa có CI tự động,
-  video demo do nhóm tự quay (xem `video.md`).
+- Điểm còn hạn chế: chưa chạy song song nhiều thiết bị (chỉ một máy), chưa có CI tự động.
 - Hướng phát triển: thêm `pytest-xdist` + nhiều thiết bị, đóng gói vào GitHub Actions với
   `reactivecircus/android-emulator-runner`.
