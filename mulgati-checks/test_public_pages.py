@@ -1,4 +1,5 @@
 import unittest
+from urllib.error import HTTPError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
@@ -24,15 +25,34 @@ def search_path(term):
 
 
 class PublicPagesTests(unittest.TestCase):
-    def read_page(self, path):
+    def read_page(self, path, *, status=200):
         parts = urlsplit(path)
         self.assertFalse(parts.scheme or parts.netloc, f"Expected a site-relative path: {path}")
         self.assertTrue(path.startswith("/") and not path.startswith("//"), path)
         request = Request(BASE_URL + path, headers={"User-Agent": "MulgatiCourseQA/1.0"})
-        with build_opener(NoRedirects()).open(request, timeout=20) as response:
-            self.assertEqual(response.status, 200, path)
+        try:
+            response = build_opener(NoRedirects()).open(request, timeout=20)
+        except HTTPError as error:
+            if error.code != status:
+                raise
+            response = error
+        with response:
+            self.assertEqual(response.status, status, path)
             self.assertEqual(response.headers.get_content_type(), "text/html", path)
             return BeautifulSoup(response.read(), "html.parser", from_encoding="utf-8")
+
+    def test_mul_1_login_form_exposes_email_and_password(self):
+        page = self.read_page("/account/login")
+        email = page.select_one('input[name="customer[email]"][type="email"]')
+        self.assertIsNotNone(email, "Missing login email field")
+        form = email.find_parent("form")
+        self.assertIsNotNone(form, "Email field is outside a form")
+        self.assertIsNotNone(form.select_one('input[name="customer[password]"][type="password"]'))
+        self.assertIsNotNone(form.select_one('[type="submit"]'), "Missing login submit control")
+
+    def test_mul_2_new_guest_cart_displays_empty_state(self):
+        page = self.read_page("/cart")
+        self.assertIn("Giỏ hàng của bạn đang trống", page.get_text(" ", strip=True))
 
     def test_mul_3_search_finds_a_relevant_product(self):
         results = self.read_page(search_path(TERM))
@@ -66,6 +86,36 @@ class PublicPagesTests(unittest.TestCase):
         self.assertIsNotNone(title, "Missing catalog H1")
         self.assertEqual(title.get_text(" ", strip=True).casefold(), "giày da nam")
         self.assertTrue(product_links(catalog), "The catalog has no product cards")
+
+    def test_mul_5_unknown_category_displays_a_not_found_page(self):
+        page = self.read_page(f"/collections/{NO_MATCH}", status=404)
+        heading = page.find("h1")
+        self.assertIsNotNone(heading, "Missing heading on not-found page")
+        self.assertIn("không tìm thấy", heading.get_text(" ", strip=True).casefold())
+
+    def test_mul_6_order_lookup_displays_its_public_form(self):
+        page = self.read_page("/pages/tim-don-hang")
+        phone = page.select_one('input[name="phone"]')
+        self.assertIsNotNone(phone, "Missing phone field on order lookup")
+        form = phone.find_parent("form")
+        self.assertIsNotNone(form, "Order lookup phone field is outside a form")
+        self.assertIsNotNone(form.select_one('input[name="name"]'), "Missing customer name field")
+        submit = form.select_one('button[type="submit"]')
+        self.assertIsNotNone(submit, "Missing order lookup submit control")
+        self.assertIn("Tìm kiếm đơn hàng", submit.get_text(" ", strip=True))
+
+    def test_mul_7_store_directory_has_the_expected_heading(self):
+        page = self.read_page("/pages/he-thong-cua-hang-moi")
+        heading = page.find("h1")
+        self.assertIsNotNone(heading, "Missing store directory heading")
+        self.assertIn("hệ thống cửa hàng", heading.get_text(" ", strip=True).casefold())
+
+    def test_mul_9_promotion_collection_has_promoted_products(self):
+        page = self.read_page("/collections/dang-khuyen-mai")
+        heading = page.find("h1")
+        self.assertIsNotNone(heading, "Missing promotion collection heading")
+        self.assertIn("khuyến mại", heading.get_text(" ", strip=True).casefold())
+        self.assertTrue(product_links(page), "No products displayed in the promotion collection")
 
 
 if __name__ == "__main__":
