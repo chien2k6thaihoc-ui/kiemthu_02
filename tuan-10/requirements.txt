@@ -1,0 +1,6 @@
+# Chỉ cần 4 thư viện: framework test, plugin Playwright, plugin báo cáo HTML.
+# Ghim version để kết quả trên máy thành viên và trên GitHub Actions giống nhau.
+pytest==9.1.1
+pytest-playwright==0.10.0
+playwright==1.66.0
+pytest-html==4.2.0
