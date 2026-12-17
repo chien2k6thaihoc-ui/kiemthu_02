@@ -172,3 +172,23 @@ tuan-04/test_smoke.py::test_swaglabs_smoke PASSED
 - Comment tiếng Việt giải thích từng bước trong bài test.
 - Không dùng `time.sleep` — dùng wait tường minh (`WebDriverWait`) khi cần chờ.
 - **Không xoá/ghi đè ảnh, log, ghi chú của các tuần trước.**
+
+## 11. Tuần 10 – Automation Testing website Mulgati (Playwright)
+
+Bộ kiểm thử tự động cho website thật **https://www.mulgati.com/** (không có mã nguồn, không có tài khoản test), viết bằng **Python + pytest + Playwright** — khác công nghệ Appium của tuần 04–09 vì đối tượng là website.
+
+- Thư mục bài làm: [`tuan-10/`](tuan-10/README.md) — hướng dẫn cài đặt và cách chạy.
+- Danh sách 49 test case (ID, dữ liệu, assertion, trạng thái): [`tuan-10/testcases.md`](tuan-10/testcases.md).
+- Nhánh nộp bài: `week-10`.
+- Chức năng đã phủ: trang chủ, link điều hướng (200/404), tìm kiếm (dương bản, âm bản, dữ liệu đặc biệt), danh mục (hiển thị, sắp xếp, lọc, tải thêm), chi tiết sản phẩm (tên/giá, chọn size), giỏ hàng (thêm, đổi số lượng, xoá), giao diện đăng nhập/đăng ký, responsive mobile/tablet.
+- Kết quả chạy thật: **46 passed, 3 xfailed** (189,60s) — báo cáo ở `tuan-10/reports/report.html`.
+- 3 lỗi website ghi nhận bằng `xfail(strict=True)` (không giả PASS): icon tìm kiếm không mở khung, nút "THÊM VÀO GIỎ HÀNG" không thêm được sản phẩm, nút "back to top" không cuộn trang.
+- CI: [`.github/workflows/web-tests.yml`](.github/workflows/web-tests.yml) chạy smoke test khi `push`/`pull_request`, chạy toàn bộ khi `workflow_dispatch`, upload báo cáo + screenshot thành artifact.
+
+```powershell
+cd tuan-10
+pip install -r requirements.txt
+python -m playwright install chromium
+python -m pytest -m smoke     # 5 test, ~30s
+python -m pytest              # toàn bộ 49 test, ~3 phút
+```
