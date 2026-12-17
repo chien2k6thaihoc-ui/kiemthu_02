@@ -17,7 +17,7 @@ async function visit(page, path) {
   const response = await page.goto(path, { waitUntil: 'domcontentloaded' });
   console.log(response.status(), page.url());
   expect(response.ok()).toBeTruthy();
-  expect(new URL(page.url()).pathname).toBe(path);
+  expect(new URL(page.url()).pathname).toBe(new URL(path, page.url()).pathname);
 }
 
 const category = '/collections/giay-da-nam';
