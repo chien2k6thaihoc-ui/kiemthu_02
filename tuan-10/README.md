@@ -2,7 +2,12 @@
 
 Bộ kiểm thử tự động **chạy được thật** cho website bán giày https://www.mulgati.com/ — website thật, không có mã nguồn, không có tài khoản test.
 
-Kết quả lần chạy chốt: **46 passed, 3 xfailed** (189,60s) trên Windows + Chromium.
+Kết quả lần chạy chốt: **46 passed, 3 xfailed** (189,60s) trên Windows + Chromium, chạy lặp lại lần 2 cũng **46 passed, 3 xfailed** (190,83s).
+
+Tài liệu đi kèm:
+
+- [testcases.md](testcases.md) – 49 test case đầy đủ + phần BLOCKED/Out of Scope + kết quả chạy thật.
+- [nghien-cuu-nhom-01.md](nghien-cuu-nhom-01.md) – phân tích 2 repo của nhóm 1 (25 câu, kèm `path:line`), bảng chọn lọc kỹ thuật và so sánh nhóm 1 ↔ nhóm 2.
 
 ## 1. Công nghệ và lý do chọn
 
@@ -59,6 +64,7 @@ tuan-10/
 ├── pytest.ini             # addopts: report, log, screenshot, trace, marker
 ├── requirements.txt
 ├── testcases.md           # danh sách test case đầy đủ + mục BLOCKED/BUG
+├── nghien-cuu-nhom-01.md  # phân tích bài nhóm 1 + bảng chọn lọc kỹ thuật
 ├── pages/
 │   ├── base_page.py       # hàm dùng chung: open, url, title, has_text, first_visible
 │   ├── home_page.py

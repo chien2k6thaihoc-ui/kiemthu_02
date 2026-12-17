@@ -104,6 +104,7 @@ Kết quả thật, lưu ở `reports/report.html` + `reports/pytest.log`:
 | 3 | `pytest tests/test_collection.py tests/test_cart.py` | 12 passed | 68,24s |
 | 4 | `pytest` (sau khi sửa) | 1 failed, 45 passed, 2 xfailed | 187,47s |
 | 5 | `pytest` **chốt** | **46 passed, 3 xfailed** | **189,60s** |
+| 6 | `pytest` chạy lặp lại để kiểm tra độ ổn định | **46 passed, 3 xfailed** | **190,83s** |
 
 Phân loại các lỗi đã gặp khi xây dựng test (giống yêu cầu phân biệt lỗi trong đề):
 

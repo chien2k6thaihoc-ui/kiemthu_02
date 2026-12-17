@@ -192,3 +192,5 @@ python -m playwright install chromium
 python -m pytest -m smoke     # 5 test, ~30s
 python -m pytest              # toàn bộ 49 test, ~3 phút
 ```
+
+- Phân tích nhóm 1 (25 câu hỏi, có dẫn `path:line`) + bảng chọn lọc kỹ thuật và so sánh nhóm 1 ↔ nhóm 2: [`tuan-10/nghien-cuu-nhom-01.md`](tuan-10/nghien-cuu-nhom-01.md).
