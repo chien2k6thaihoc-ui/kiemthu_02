@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-07-01","[FHS-07-01] Mở câu hỏi thường gặp","/cau-hoi-thuong-gap","Mở trang và kiểm tra phần khách hàng mới","Trang có nội dung hướng dẫn đặt hàng và thông tin vận chuyển.","FHS-07"
+"FHS-07-02","[FHS-07-02] Liên kết đặt hàng","Trang FAQ","Mở liên kết hướng dẫn đặt hàng trong câu trả lời","Trang đích hướng dẫn đặt hàng, có nội dung liên quan đến giỏ hàng.","FHS-07"
+"FHS-07-03","[FHS-07-03] Liên kết phí giao hàng","Trang FAQ","Theo liên kết phí vận chuyển","Trang đích mô tả vận chuyển và các điều kiện phí.","FHS-07"
+"FHS-07-04","[FHS-07-04] Hướng dẫn số lượng","/huong-dan-dat-hang","Tìm phần chọn số lượng và giỏ hàng","Nội dung giải thích cách điều chỉnh số lượng trước khi đặt.","FHS-07"
+"FHS-07-05","[FHS-07-05] Hướng dẫn thanh toán","/huong-dan-dat-hang","Đọc từ bước kiểm tra giỏ đến phần thanh toán","Có mô tả cách chuyển từ giỏ sang bước thanh toán và thứ tự rõ ràng.","FHS-07"
+"FHS-07-06","[FHS-07-06] Quay lại FAQ","Trang FAQ","Mở hướng dẫn từ FAQ rồi quay về tab hoặc trang ban đầu","FAQ vẫn truy cập được và liên kết khác vẫn hoạt động.","FHS-07"

@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-02-01","[FHS-02-01] Tìm tên có dấu","Nhà Giả Kim","Nhập tên vào ô tìm kiếm rồi nhấn Enter","Có kết quả mang tên Nhà Giả Kim, không chỉ là mục gợi ý ngoài danh sách.","FHS-02"
+"FHS-02-02","[FHS-02-02] Tìm theo tác giả","Paulo Coelho","Tìm tên tác giả rồi mở sách phù hợp","Có ít nhất một đầu sách ghi đúng tác giả Paulo Coelho.","FHS-02"
+"FHS-02-03","[FHS-02-03] Tìm từ khóa không khớp","FHSqa987654321xyz","Gửi truy vấn và xem vùng kết quả chính","Có trạng thái không tìm thấy hoặc số kết quả bằng 0. Gợi ý khác được phân biệt.","FHS-02"
+"FHS-02-04","[FHS-02-04] Từ khóa toàn khoảng trắng","Ba dấu cách","Nhập khoảng trắng rồi gửi","Hệ thống chặn, yêu cầu nhập lại hoặc đưa về trạng thái tìm kiếm ban đầu, không báo lỗi ứng dụng.","FHS-02"
+"FHS-02-05","[FHS-02-05] Thay từ khóa","Nhà Giả Kim rồi Dế Mèn","Tìm lần lượt hai cụm, chờ mỗi lần tải xong","Ô tìm và kết quả cuối phản ánh Dế Mèn, không giữ tiêu đề truy vấn đầu.","FHS-02"
+"FHS-02-06","[FHS-02-06] Từ tìm kiếm đến đúng ấn bản","Một thẻ có ghi năm tái bản","Ghi tên và năm trên thẻ rồi bấm vào sách","Tên và năm tái bản khớp trang chi tiết của thẻ đã bấm.","FHS-02"

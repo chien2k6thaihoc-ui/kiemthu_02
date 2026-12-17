@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-09-01","[FHS-09-01] Mở chính sách","/doi-tra-hang","Đọc tiêu đề và phần giới thiệu","Nội dung nói về đổi trả và hoàn tiền trên Fahasa.","FHS-09"
+"FHS-09-02","[FHS-09-02] Trường hợp sách lỗi","Trang đổi trả","Tìm nội dung về thiếu trang hoặc lỗi in","Xác định được hướng xử lý cho sách lỗi kỹ thuật.","FHS-09"
+"FHS-09-03","[FHS-09-03] Trường hợp giao thiếu","Trang đổi trả","Đọc trường hợp giao nhầm hoặc thiếu hàng","Có chỉ dẫn xử lý hoặc liên hệ khi thiếu sản phẩm.","FHS-09"
+"FHS-09-04","[FHS-09-04] Điều kiện thời hạn","Trang đổi trả","So sánh thời hạn chung và thời hạn báo lỗi khi nhận hàng","Phân biệt được phạm vi và thời điểm bắt đầu tính cho từng loại.","FHS-09"
+"FHS-09-05","[FHS-09-05] Ngoại lệ sách cũ","Trang đổi trả","Tìm điều khoản áp dụng cho sách cũ","Xác định được nhóm hàng bị loại trừ theo chính sách công bố.","FHS-09"
+"FHS-09-06","[FHS-09-06] Hoàn tiền","Trang đổi trả","Đọc phương thức xử lý tiền hoàn","Có mô tả cách hoàn tiền theo hình thức thanh toán hoặc hướng dẫn liên hệ.","FHS-09"

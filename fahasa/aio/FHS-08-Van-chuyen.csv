@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-08-01","[FHS-08-01] Phương thức vận chuyển","/phuong-thuc-van-chuyen","Mở trang và kiểm tra tiêu đề cùng nội dung","Đúng chủ đề vận chuyển và có thông tin giao hàng.","FHS-08"
+"FHS-08-02","[FHS-08-02] Xem biểu phí","Trang vận chuyển","Tìm điều kiện tính phí cho một khu vực công bố","Nhận diện được phạm vi và phí hoặc cách tính tương ứng.","FHS-08"
+"FHS-08-03","[FHS-08-03] Xem thời gian giao hàng","Trang FAQ","Tìm nội dung về thời gian giao hàng","Có thông tin thời gian kèm khu vực hoặc điều kiện áp dụng.","FHS-08"
+"FHS-08-04","[FHS-08-04] So sánh hai khu vực","Trang FAQ có hai khu vực","Đọc nội dung giao hàng từng khu vực","Xác định được mốc thời gian thuộc từng khu vực, không gán chéo.","FHS-08"
+"FHS-08-05","[FHS-08-05] Kiểm tra ngoại lệ","Trang thông tin giao hàng","Tìm nội dung về hàng sắp phát hành hoặc khả năng chậm giao","Điều kiện có thể làm thay đổi thời gian được nêu rõ nếu được công bố.","FHS-08"
+"FHS-08-06","[FHS-08-06] Đối chiếu hai trang","FAQ và phương thức vận chuyển","So sánh cùng khu vực, thời điểm và phương thức ở hai trang","Các chỉ dẫn trùng phạm vi nhất quán. Nếu thiếu dữ liệu so sánh thì ghi chưa đủ điều kiện.","FHS-08"

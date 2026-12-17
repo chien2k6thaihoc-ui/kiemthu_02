@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-10-01","[FHS-10-01] Trang chủ desktop","1440 × 900 ở mức thu phóng 100%","Mở trang chủ, menu và ô tìm kiếm","Các điều khiển không chồng lấn, mở và đóng được.","FHS-10"
+"FHS-10-02","[FHS-10-02] Danh mục tablet","768 × 1024","Mở danh mục rồi xem bộ lọc và danh sách","Chữ, giá và thẻ sản phẩm nằm trong vùng hiển thị, thao tác lọc tiếp cận được.","FHS-10"
+"FHS-10-03","[FHS-10-03] Tìm kiếm trên điện thoại","390 × 844","Mở tìm kiếm, nhập Nhà Giả Kim và đóng bàn phím sau khi gửi","Kết quả đọc được và chọn được thẻ sản phẩm.","FHS-10"
+"FHS-10-04","[FHS-10-04] Chi tiết ở chiều rộng hẹp","320 × 640","Mở trang sách, cuộn từ bìa đến mô tả","Không tràn ngang toàn trang, nút cố định không che nội dung cuối.","FHS-10"
+"FHS-10-05","[FHS-10-05] Xoay màn hình","390 × 844 rồi 844 × 390","Mở menu, xoay ngang rồi xoay dọc và đóng menu","Menu vẫn điều khiển được và trang chính nhận thao tác sau khi đóng.","FHS-10"
+"FHS-10-06","[FHS-10-06] Giỏ trống trên mobile","360 × 800, phiên khách mới","Mở giỏ rồi dùng điều hướng quay lại","Thông báo giỏ trống và nút quay lại nằm trong vùng thao tác, không bị che.","FHS-10"

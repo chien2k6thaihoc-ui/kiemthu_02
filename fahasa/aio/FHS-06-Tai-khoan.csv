@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-06-01","[FHS-06-01] Mở đăng nhập","Phiên khách","Vào Tài khoản rồi mở Đăng nhập","Có ô định danh, ô mật khẩu và hành động đăng nhập.","FHS-06"
+"FHS-06-02","[FHS-06-02] Che mật khẩu","Trình duyệt riêng tư","Nhập chuỗi mẫu vào ô mật khẩu, không gửi","Ký tự được che mặc định và không xuất hiện trên thanh địa chỉ.","FHS-06"
+"FHS-06-03","[FHS-06-03] Dữ liệu bắt buộc","Form trống","Quan sát nút gửi và kiểm tra xác thực trường trống trong trình duyệt","Có cơ chế ngăn đăng nhập trống hoặc thông báo trường bắt buộc.","FHS-06"
+"FHS-06-04","[FHS-06-04] Mở đăng ký","Phiên khách","Chuyển từ Đăng nhập sang Đăng ký, dừng trước gửi mã","Form đăng ký hiện đúng nhãn, có thể quay lại đăng nhập.","FHS-06"
+"FHS-06-05","[FHS-06-05] Khôi phục mật khẩu","Phiên khách","Chọn Quên mật khẩu, đọc hướng dẫn và quay lại, không yêu cầu mã","Hiện hướng dẫn khôi phục và trường liên hệ tương ứng.","FHS-06"
+"FHS-06-06","[FHS-06-06] Đăng nhập và đăng xuất","Tài khoản thử được cấp, môi trường được phép","Đăng nhập đúng, xem thông tin phiên rồi đăng xuất và tải lại","Đúng tài khoản sau đăng nhập. Sau đăng xuất, nội dung riêng yêu cầu xác thực lại.","FHS-06"

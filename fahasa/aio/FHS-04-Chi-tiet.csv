@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-04-01","[FHS-04-01] Đúng tên sách","/nha-gia-kim-tai-ban-2025.html","Mở địa chỉ trên Fahasa và đọc tiêu đề sản phẩm","Tên sách chính là Nhà Giả Kim và thông tin ấn bản phù hợp đường dẫn.","FHS-04"
+"FHS-04-02","[FHS-04-02] Tác giả và thông tin xuất bản","Nhà Giả Kim tái bản 2025","Mở phần thông tin chi tiết của sách","Tác giả Paulo Coelho và các trường xuất bản công bố có giá trị đọc được.","FHS-04"
+"FHS-04-03","[FHS-04-03] Kiểm tra ảnh bìa","Sách có ảnh","Mở ảnh chính rồi chọn một ảnh phụ nếu có","Ảnh tải được và ảnh lớn phù hợp hình đã chọn.","FHS-04"
+"FHS-04-04","[FHS-04-04] Đối chiếu giá","Sách còn bán, cùng phiên và ưu đãi","Ghi giá bán trên danh mục rồi mở đúng ấn bản ngay sau đó","Giá cùng điều kiện khớp. Nếu có chênh lệch do ưu đãi riêng thì điều kiện được thể hiện.","FHS-04"
+"FHS-04-05","[FHS-04-05] Xem mô tả","Sách có phần giới thiệu dài","Mở phần giới thiệu và bấm xem thêm nếu đang thu gọn","Nội dung mở rộng đúng sách và đọc được đến cuối.","FHS-04"
+"FHS-04-06","[FHS-04-06] Trạng thái hết hàng","Cần sách được đánh dấu hết hàng","Mở trang và quan sát nút mua, không đặt hàng","Trạng thái hết hàng rõ ràng và không cho mua ngay như hàng sẵn có. Đặt trước nếu có được phân biệt.","FHS-04"

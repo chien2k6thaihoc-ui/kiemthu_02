@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-05-01","[FHS-05-01] Giỏ trống","Phiên khách sạch","Mở biểu tượng giỏ hàng","Hiện trạng thái trống và không có dòng hàng tính tiền.","FHS-05"
+"FHS-05-02","[FHS-05-02] Thêm một đầu sách","Giỏ thử riêng, một sách còn hàng Dọn sạch giỏ sau khi kiểm tra.","Chọn số lượng 1 rồi thêm và mở giỏ","Đúng tên, ấn bản, giá và số lượng 1.","FHS-05"
+"FHS-05-03","[FHS-05-03] Tăng giảm số lượng","Giỏ thử riêng, sách có thể mua 2 bản Dọn sạch giỏ sau khi kiểm tra.","Đổi từ 1 lên 2 rồi về 1, kiểm tra từng lần","Thành tiền mỗi lần bằng giá bán nhân số lượng sau điều chỉnh đã công bố.","FHS-05"
+"FHS-05-04","[FHS-05-04] Xóa một dòng","Giỏ thử riêng có A và B Dọn sạch giỏ sau khi kiểm tra.","Xóa A rồi đọc lại giỏ","B giữ nguyên số lượng, tổng loại phần của A và tính lại ưu đãi nếu có.","FHS-05"
+"FHS-05-05","[FHS-05-05] Biên số lượng","Môi trường thử biết giới hạn N","Thử N rồi N+1 trên sản phẩm mẫu","N được chấp nhận. N+1 bị chặn hoặc điều chỉnh về giới hạn với phản hồi rõ ràng.","FHS-05"
+"FHS-05-06","[FHS-05-06] Tiếp tục mua hàng","Giỏ thử riêng có một sách Dọn sạch giỏ sau khi kiểm tra.","Từ giỏ quay lại mua sắm bằng liên kết hoặc logo rồi mở lại giỏ","Sản phẩm và số lượng vẫn còn trong phiên.","FHS-05"

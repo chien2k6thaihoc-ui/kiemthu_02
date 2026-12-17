@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-03-01","[FHS-03-01] Phân cấp danh mục","Sách Trong Nước","Mở Văn học, chọn Tiểu thuyết nếu có và xem đường dẫn phân cấp","Nhóm con thuộc đúng nhánh sách đã chọn và danh sách mang tên tương ứng.","FHS-03"
+"FHS-03-02","[FHS-03-02] Chọn khoảng giá","Danh mục có bộ lọc giá","Ghi giới hạn bộ lọc, áp dụng và kiểm tra giá theo tiêu chí hiển thị của 5 thẻ đầu","Các giá dùng để lọc nằm trong khoảng đã chọn, gồm biên nếu được ghi là bao gồm.","FHS-03"
+"FHS-03-03","[FHS-03-03] Lọc theo nhà cung cấp","Danh mục có tùy chọn này","Chọn một nhà cung cấp rồi mở hai kết quả trong tab mới","Thông tin nhà cung cấp khớp bộ lọc ở cả hai sách.","FHS-03"
+"FHS-03-04","[FHS-03-04] Gỡ bộ lọc","Danh sách đang lọc","Xóa điều kiện đã chọn rồi tải lại danh sách","Điều kiện cũ không còn được đánh dấu và danh sách trở về phạm vi tương ứng.","FHS-03"
+"FHS-03-05","[FHS-03-05] Sắp xếp giá tăng","Danh sách có sắp xếp giá và ít nhất 3 sách","Chọn giá tăng dần, chờ tải rồi ghi giá so sánh của các thẻ thường","Dãy giá không giảm theo loại giá dùng để sắp xếp, loại trừ quảng cáo được đánh dấu.","FHS-03"
+"FHS-03-06","[FHS-03-06] Chuyển trang","Danh mục có ít nhất 2 trang","Qua trang sau rồi trở lại trang trước","Chỉ báo trang và danh sách cập nhật tương ứng, không mất danh mục.","FHS-03"

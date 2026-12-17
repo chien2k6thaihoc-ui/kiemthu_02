@@ -1,0 +1,7 @@
+﻿Existing Case ID,Title,Precondition,Step,Expected Result,Tags
+"FHS-01-01","[FHS-01-01] Nhận diện trang chủ","Phiên mới","Mở https://www.fahasa.com/ và đọc tiêu đề cùng vùng nội dung chính","Tiêu đề nhận diện Fahasa và có nội dung mua sắm, không phải trang xác minh.","FHS-01"
+"FHS-01-02","[FHS-01-02] Mở nhóm hàng","Máy tính","Mở menu danh mục và kiểm tra các nhóm cấp một","Có Sách Trong Nước và nhóm văn phòng phẩm hoặc dụng cụ học sinh, tên đọc được.","FHS-01"
+"FHS-01-03","[FHS-01-03] Vào Văn học","Menu Sách Trong Nước","Mở nhóm sách rồi chọn Văn học","Tiêu đề hoặc đường dẫn phân cấp nhận diện đúng Văn học và có sản phẩm phù hợp.","FHS-01"
+"FHS-01-04","[FHS-01-04] Quay lại bằng logo","Đang ở chi tiết sách","Bấm logo Fahasa","Trang chủ mở lại, thanh tìm kiếm sử dụng được.","FHS-01"
+"FHS-01-05","[FHS-01-05] Đóng menu","Menu đang mở","Bấm ngoài menu rồi thử mở lại","Lớp menu đóng, nội dung chính dùng được và menu mở lại được.","FHS-01"
+"FHS-01-06","[FHS-01-06] Quay lại từ danh mục","Trang chủ","Vào một danh mục rồi dùng Back một lần","Trở về trang trước và các liên kết điều hướng tiếp tục hoạt động.","FHS-01"
