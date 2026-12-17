@@ -19,7 +19,7 @@ test('PDP01 Đúng tên, giá và ảnh sản phẩm', async ({ page }) => {
   await expect(page).toHaveURL(path);
   await expect(page.locator('h1')).toHaveText(name);
   await expect(page.locator('.current-price:visible').first()).toHaveText(/[1-9][\d.,]+\s*[₫đ]/i);
-  const image = page.locator('img:visible').filter({ visible: true });
+  const image = page.locator('img:visible');
   await expect.poll(() => image.evaluateAll((images, title) =>
     images.some(img => img.alt.includes(title) && img.naturalWidth > 0), name)).toBe(true);
 });
@@ -38,4 +38,3 @@ test('CAT01 Giá thấp đến cao', async ({ page }) => {
     return prices.length >= 3 && prices.every((p, i) => p > 0 && (!i || p >= prices[i - 1]));
   }).toBe(true);
 });
-
