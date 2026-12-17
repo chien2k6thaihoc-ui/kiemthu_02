@@ -172,3 +172,7 @@ tuan-04/test_smoke.py::test_swaglabs_smoke PASSED
 - Comment tiếng Việt giải thích từng bước trong bài test.
 - Không dùng `time.sleep` — dùng wait tường minh (`WebDriverWait`) khi cần chờ.
 - **Không xoá/ghi đè ảnh, log, ghi chú của các tuần trước.**
+
+## Kiểm thử website Mulgati – Nhóm 2
+
+Xem [hướng dẫn Playwright trên Windows](web/README.md) và [danh sách ca kiểm thử](web/CASES.md). Phần web chạy độc lập với Appium.
