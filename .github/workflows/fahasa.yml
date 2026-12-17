@@ -1,0 +1,43 @@
+name: Fahasa checks
+on:
+  push:
+    branches: [qa/fahasa-checks, main]
+    paths: ['fahasa/**', '.github/workflows/fahasa.yml']
+  pull_request:
+    paths: ['fahasa/**', '.github/workflows/fahasa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fahasa-public
+  cancel-in-progress: false
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r fahasa/requirements.txt
+      - name: Validate 10 AIO files
+        run: python -m unittest discover -s fahasa/tests -p test_aio.py -v
+      - name: Check public HTML
+        shell: bash
+        run: |
+          code=0
+          python fahasa/run.py > fahasa.log 2>&1 || code=$?
+          cat fahasa.log
+          tail -1 fahasa.log >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" = 2 ]; then
+            echo "::warning::Website access restricted. See SKIP results in fahasa.log."
+            exit 0
+          fi
+          exit "$code"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fahasa-results
+          path: fahasa.log
+          retention-days: 7
