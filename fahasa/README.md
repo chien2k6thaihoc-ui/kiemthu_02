@@ -39,3 +39,16 @@ Trong dự án Jira mới của nhóm, mở AIO Tests → Cases → Import cases
 Đây là ma trận đề xuất theo website và các trang trợ giúp của Fahasa. Chưa có mã ticket hoặc điều kiện nghiệm thu được duyệt cho đề tài mới. Các ca về lọc, tài khoản và dữ liệu biên cần đối chiếu giao diện và quy tắc thực tế. Giỏ thử yêu cầu phiên cô lập được phép và dọn sau khi chạy. Dừng trước đặt đơn, thanh toán và gửi OTP thật.
 
 Mỗi file có 6 ca, lần lượt về trang chủ, tìm kiếm, danh mục, chi tiết sách, giỏ hàng, tài khoản, FAQ, vận chuyển, đổi trả và responsive. Các hàm test_fhs_XX_YY đối chiếu mã FHS-XX-YY và kiểm tra một phần nội dung HTML thuộc 5 nhóm 01, 04, 07, 08, 09. Thao tác giao diện, dữ liệu người dùng và thiết bị cần chạy riêng theo ca. Các kết quả CI chưa được đồng bộ vào AIO.
+
+## Chạy Selenium WebDriver
+
+Cài Chrome và chạy từ thư mục gốc repo.
+
+```powershell
+python -m pip install -r fahasa/requirements-selenium.txt
+python fahasa/tests/test_selenium.py
+```
+
+Thêm --headed để mở cửa sổ Chrome. Selenium Manager tìm ChromeDriver tương thích.
+Bộ chạy có 6 ca cho 5 nhóm FHS. Ảnh được ghi vào fahasa-artifacts/selenium.
+Mã thoát 2 biểu thị có ca SKIP vì hạn chế truy cập. GitHub Actions lưu log và ảnh riêng.
